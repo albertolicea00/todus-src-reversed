@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-16 — cu.todus.android-v30102.apk — SHA-256: `8da7f305e9763e542b087935714b726fafa3e26105e9e6f96261074c56461ce1`
+
+- Renamed Related RE Repositories and linked Picta, Ticket and Viajando.
+
 ## 2026-11-15 — cu.todus.android-v30102.apk — SHA-256: `8da7f305e9763e542b087935714b726fafa3e26105e9e6f96261074c56461ce1`
 
 - Reconstructed 20 Room entity classes across `cu.todus.android.data.db.entity.{cache,configs,toDus}` (`BotShortcut`, `Product`, `WelcomeMessage`, `Config`, `Heritage`, `Values`, `Attachment`, `ChunkEntity`, `Contact`, `LinkedDevice`, `MarkerAction`, `Message`, `Reaction`, `Room`, `RosterChange`, `Status`, `Sticker`, `StickerPack`, `User`, `UserRoomJoin`).
