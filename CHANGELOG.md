@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-17 — cu.todus.android-v30102.apk — SHA-256: `8da7f305e9763e542b087935714b726fafa3e26105e9e6f96261074c56461ce1`
+
+- Corrected stale `README.md` status (57 reconstructed classes) and regenerated the repository inventory table with current counts.
+
 ## 2026-12-16 — cu.todus.android-v30102.apk — SHA-256: `8da7f305e9763e542b087935714b726fafa3e26105e9e6f96261074c56461ce1`
 
 - Renamed Related RE Repositories and linked Picta, Ticket and Viajando.

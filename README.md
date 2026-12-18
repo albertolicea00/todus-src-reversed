@@ -52,7 +52,7 @@ See [metadata extraction](docs/target-metadata.md) to reproduce these values fro
 | :--- | :--- | :--- |
 | APK identification and setup | Complete for current APK | Target APK (`cu.todus.android-v30102.apk`) placed in `.workspace/bin/`; SHA-256, version, and SDK metadata verified; folder and doc structure initialized. |
 | APK decompilation and extraction | Complete for current APK | Decompiled via JADX `1.5.6` and Apktool `3.0.3` (`src/`, `app/AndroidManifest.xml`, `app/res/`, `app/assets/`); local smali archived (`smali-2.1.2.30102.zip`). |
-| Clean Java reconstruction | Initial baseline complete | 17 core entrypoints, DBs, TLS/crypto, XMPP, REST, and WebRTC classes reconstructed under `app/src/main/java/cu/todus/android/` and mapped in `mappings/classes.json`. |
+| Clean Java reconstruction | Initial baseline complete | 57 classes reconstructed (17 core entrypoints, DBs, TLS/crypto, XMPP, REST, and WebRTC classes, plus 40 Room entity, constant, exception, and preference classes) under `app/src/main/java/cu/todus/android/` and mapped in `mappings/classes.json`. |
 | Protocol and feature analysis | Static baseline complete | Architecture, XMPP/WebRTC signaling, `*.todus.cu` endpoints, Blowfish/TLS/manifest security, Room schemas, and domain models documented in `docs/`. |
 | Build and behavioral validation | Pending | Static compilation audit and isolated emulator runtime checks deferred to `v1.1+`. |
 
@@ -124,17 +124,17 @@ For complete details, branching guidelines, and the APK upgrade procedure, see [
 
 *Generated files under `.workspace/` and the local `smali/` directory are excluded from Git, except for `.gitkeep` files that keep empty directories in clones. `handoff.md` is tracked so a paused session can be resumed. A fresh clone needs the matching APK to regenerate smali, or a separately obtained versioned smali ZIP.*
 
-Repository inventory for the current target (2026-11-14, pre-decompilation):
+Repository inventory for the current target (2026-12-17):
 
 | Item | Count | Location |
 | :--- | ---: | :--- |
-| Decompiled Java files | 0 | `src/` (pending `make decompile`) |
-| Clean Java reconstruction files | 0 | `app/src/main/java/` |
-| Local smali files | 0 | `smali/` (ignored by Git; pending `make decompile`) |
-| Extracted resource files | 0 | `app/res/` (pending `make decompile`) |
-| Extracted asset files | 0 | `app/assets/` (pending `make decompile`) |
+| Decompiled Java files | 2,066 | `src/` |
+| Clean Java reconstruction files | 57 | `app/src/main/java/` |
+| Local smali files | 63,067 | `smali/` (ignored by Git) |
+| Extracted resource files | 160 | `app/res/` |
+| Extracted asset files | 1 | `app/assets/` |
 | Topic documents | 12 | `docs/` |
-| Class mappings | 0 | `mappings/classes.json` |
+| Class mappings | 57 | `mappings/classes.json` |
 | Analysis scripts | 7 | `scripts/` |
 
 ## Legal Notice
