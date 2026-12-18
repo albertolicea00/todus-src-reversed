@@ -7,9 +7,9 @@
 ![Last Update](https://img.shields.io/badge/Last%20Update-November%202026-lightgrey?style=flat-square)
 
 <!-- 50 blocks; each full block = 2% of combined TODO + source reconstruction progress --> <!-- do not delete this progress-bar-->
-<span style="white-space: nowrap;"><code>[█████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 34%</code></span>
+<span style="white-space: nowrap;"><code>[██████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 37%</code></span>
 
-**Overall progress: 34%** (Task-list: 35/52 [67%]; Source reconstruction: 57/2066 [2.8%]). Run `make progress` or `make inventory` to refresh from [TODO.md](TODO.md) and `make stats`.
+**Overall progress: 37%** (Task-list: 35/52 [67%]; Source reconstruction: 182/2066 [8.8%]). Run `make progress` or `make inventory` to refresh from [TODO.md](TODO.md) and `make stats`.
 
 **Main-package exact source links: 17/2066 (0.8%).** This counts JADX-decompiled Java files under `src/cu/` with one exact clean-source candidate in `app/src/main/java/`; it does not verify implementation completeness. The [reconstruction inventory](docs/reconstruction-inventory.md) reports current counts, and the [unlinked-source review ledger](docs/unmapped-source-review.md) tracks per-source classifications (`2,049` classes remain unlinked for incremental reconstruction).
 
@@ -52,7 +52,7 @@ See [metadata extraction](docs/target-metadata.md) to reproduce these values fro
 | :--- | :--- | :--- |
 | APK identification and setup | Complete for current APK | Target APK (`cu.todus.android-v30102.apk`) placed in `.workspace/bin/`; SHA-256, version, and SDK metadata verified; folder and doc structure initialized. |
 | APK decompilation and extraction | Complete for current APK | Decompiled via JADX `1.5.6` and Apktool `3.0.3` (`src/`, `app/AndroidManifest.xml`, `app/res/`, `app/assets/`); local smali archived (`smali-2.1.2.30102.zip`). |
-| Clean Java reconstruction | Initial baseline complete | 57 classes reconstructed (17 core entrypoints, DBs, TLS/crypto, XMPP, REST, and WebRTC classes, plus 40 Room entity, constant, exception, and preference classes) under `app/src/main/java/cu/todus/android/` and mapped in `mappings/classes.json`. |
+| Clean Java reconstruction | In progress | 182 classes reconstructed (17 core entrypoints, DBs, TLS/crypto, XMPP, REST, and WebRTC classes; 40 Room entity, constant, exception, and preference classes; 125 Room POJOs, DAOs, REST DTOs, XMPP payload and wrapper models) under `app/src/main/java/cu/todus/android/` and mapped in `mappings/classes.json`. |
 | Protocol and feature analysis | Static baseline complete | Architecture, XMPP/WebRTC signaling, `*.todus.cu` endpoints, Blowfish/TLS/manifest security, Room schemas, and domain models documented in `docs/`. |
 | Build and behavioral validation | Pending | Static compilation audit and isolated emulator runtime checks deferred to `v1.1+`. |
 
@@ -129,12 +129,12 @@ Repository inventory for the current target (2026-12-17):
 | Item | Count | Location |
 | :--- | ---: | :--- |
 | Decompiled Java files | 2,066 | `src/` |
-| Clean Java reconstruction files | 57 | `app/src/main/java/` |
+| Clean Java reconstruction files | 182 | `app/src/main/java/` |
 | Local smali files | 63,067 | `smali/` (ignored by Git) |
 | Extracted resource files | 160 | `app/res/` |
 | Extracted asset files | 1 | `app/assets/` |
 | Topic documents | 12 | `docs/` |
-| Class mappings | 57 | `mappings/classes.json` |
+| Class mappings | 182 | `mappings/classes.json` |
 | Analysis scripts | 7 | `scripts/` |
 
 ## Legal Notice

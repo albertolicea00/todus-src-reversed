@@ -3,6 +3,9 @@
 ## 2026-12-17 — cu.todus.android-v30102.apk — SHA-256: `8da7f305e9763e542b087935714b726fafa3e26105e9e6f96261074c56461ce1`
 
 - Corrected stale `README.md` status (57 reconstructed classes) and regenerated the repository inventory table with current counts.
+- Reconstructed 125 classes: `data/db/pojo/**` (Room POJOs and message content/info payloads), `db/dao/toDus` (14 Room DAOs), `data/rest/**` (REST request/response DTOs and entities), `data/xmpp` (XMPP payload models), and `data/wrapper`; mapped in `mappings/classes.json` (`mapping_issues: 0`). Remaining javac errors in these files come from library jars not in the local classpath (Compose runtime, Paging, coroutines) and from app classes not yet reconstructed (`utils`, `volatileState`, `data.paths`).
+- Ported the reconstructed-class bytecode filter to `scripts/compile-reconstruction.py`.
+- Known pre-existing issue: `db/ToDusDatabase.java` uses Kotlin `import ... as` syntax and does not parse as Java.
 
 ## 2026-12-16 — cu.todus.android-v30102.apk — SHA-256: `8da7f305e9763e542b087935714b726fafa3e26105e9e6f96261074c56461ce1`
 
