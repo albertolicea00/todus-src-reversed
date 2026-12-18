@@ -291,6 +291,631 @@
       "clean": "cu.todus.android.data.db.entity.toDus.UserRoomJoin",
       "role": "Room join entity linking a User to a Room with affiliation role (owner/admin/member/none)",
       "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.ChannelSubscriber": {
+      "clean": "cu.todus.android.data.db.pojo.ChannelSubscriber",
+      "role": "Room query POJO / relation projection",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.FollowPartner": {
+      "clean": "cu.todus.android.data.db.pojo.FollowPartner",
+      "role": "Room query POJO / relation projection",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.Friend": {
+      "clean": "cu.todus.android.data.db.pojo.Friend",
+      "role": "Room query POJO / relation projection",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.MarkerWithPartner": {
+      "clean": "cu.todus.android.data.db.pojo.MarkerWithPartner",
+      "role": "Room query POJO / relation projection",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.MessageWithAttachments": {
+      "clean": "cu.todus.android.data.db.pojo.MessageWithAttachments",
+      "role": "Room query POJO / relation projection",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.MessageWithPartnerWithReactions": {
+      "clean": "cu.todus.android.data.db.pojo.MessageWithPartnerWithReactions",
+      "role": "Room query POJO / relation projection",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.MessageWithPartnerWithRoomWithReactions": {
+      "clean": "cu.todus.android.data.db.pojo.MessageWithPartnerWithRoomWithReactions",
+      "role": "Room query POJO / relation projection",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.MsgWithDate": {
+      "clean": "cu.todus.android.data.db.pojo.MsgWithDate",
+      "role": "Room query POJO / relation projection",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.NearPartner": {
+      "clean": "cu.todus.android.data.db.pojo.NearPartner",
+      "role": "Room query POJO / relation projection",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.Partner": {
+      "clean": "cu.todus.android.data.db.pojo.Partner",
+      "role": "Room query POJO / relation projection",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.ReactionWithPartner": {
+      "clean": "cu.todus.android.data.db.pojo.ReactionWithPartner",
+      "role": "Room query POJO / relation projection",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.RoomItemView": {
+      "clean": "cu.todus.android.data.db.pojo.RoomItemView",
+      "role": "Room query POJO / relation projection",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.RoomMember": {
+      "clean": "cu.todus.android.data.db.pojo.RoomMember",
+      "role": "Room query POJO / relation projection",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.StatusForPagination": {
+      "clean": "cu.todus.android.data.db.pojo.StatusForPagination",
+      "role": "Room query POJO / relation projection",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.StatusWithPartnersOrRooms": {
+      "clean": "cu.todus.android.data.db.pojo.StatusWithPartnersOrRooms",
+      "role": "Room query POJO / relation projection",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.StickerGroup": {
+      "clean": "cu.todus.android.data.db.pojo.StickerGroup",
+      "role": "Room query POJO / relation projection",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.UserCommon": {
+      "clean": "cu.todus.android.data.db.pojo.UserCommon",
+      "role": "Room query POJO / relation projection",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.content.AudioContent": {
+      "clean": "cu.todus.android.data.db.pojo.content.AudioContent",
+      "role": "Message content payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.content.ButtonContent": {
+      "clean": "cu.todus.android.data.db.pojo.content.ButtonContent",
+      "role": "Message content payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.content.ButtonTemplate": {
+      "clean": "cu.todus.android.data.db.pojo.content.ButtonTemplate",
+      "role": "Message content payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.content.CallContent": {
+      "clean": "cu.todus.android.data.db.pojo.content.CallContent",
+      "role": "Message content payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.content.ContactContent": {
+      "clean": "cu.todus.android.data.db.pojo.content.ContactContent",
+      "role": "Message content payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.content.Content": {
+      "clean": "cu.todus.android.data.db.pojo.content.Content",
+      "role": "Message content payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.content.DeleteOwnerMessageContent": {
+      "clean": "cu.todus.android.data.db.pojo.content.DeleteOwnerMessageContent",
+      "role": "Message content payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.content.DeletedContent": {
+      "clean": "cu.todus.android.data.db.pojo.content.DeletedContent",
+      "role": "Message content payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.content.EditedContent": {
+      "clean": "cu.todus.android.data.db.pojo.content.EditedContent",
+      "role": "Message content payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.content.EmojiContent": {
+      "clean": "cu.todus.android.data.db.pojo.content.EmojiContent",
+      "role": "Message content payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.content.EventContent": {
+      "clean": "cu.todus.android.data.db.pojo.content.EventContent",
+      "role": "Message content payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.content.FileContent": {
+      "clean": "cu.todus.android.data.db.pojo.content.FileContent",
+      "role": "Message content payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.content.ForwardedContent": {
+      "clean": "cu.todus.android.data.db.pojo.content.ForwardedContent",
+      "role": "Message content payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.content.GifContent": {
+      "clean": "cu.todus.android.data.db.pojo.content.GifContent",
+      "role": "Message content payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.content.ImageContent": {
+      "clean": "cu.todus.android.data.db.pojo.content.ImageContent",
+      "role": "Message content payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.content.LinkEntity": {
+      "clean": "cu.todus.android.data.db.pojo.content.LinkEntity",
+      "role": "Message content payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.content.LinkInfoContent": {
+      "clean": "cu.todus.android.data.db.pojo.content.LinkInfoContent",
+      "role": "Message content payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.content.LocationContent": {
+      "clean": "cu.todus.android.data.db.pojo.content.LocationContent",
+      "role": "Message content payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.content.PubDeletedContent": {
+      "clean": "cu.todus.android.data.db.pojo.content.PubDeletedContent",
+      "role": "Message content payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.content.PubEditedContent": {
+      "clean": "cu.todus.android.data.db.pojo.content.PubEditedContent",
+      "role": "Message content payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.content.ReactionContent": {
+      "clean": "cu.todus.android.data.db.pojo.content.ReactionContent",
+      "role": "Message content payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.content.RefreshToDusIdContent": {
+      "clean": "cu.todus.android.data.db.pojo.content.RefreshToDusIdContent",
+      "role": "Message content payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.content.ReplyMsgContent": {
+      "clean": "cu.todus.android.data.db.pojo.content.ReplyMsgContent",
+      "role": "Message content payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.content.StatusExistenceContent": {
+      "clean": "cu.todus.android.data.db.pojo.content.StatusExistenceContent",
+      "role": "Message content payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.content.StickerContent": {
+      "clean": "cu.todus.android.data.db.pojo.content.StickerContent",
+      "role": "Message content payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.content.StreamVideoContent": {
+      "clean": "cu.todus.android.data.db.pojo.content.StreamVideoContent",
+      "role": "Message content payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.content.TemplateContent": {
+      "clean": "cu.todus.android.data.db.pojo.content.TemplateContent",
+      "role": "Message content payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.content.VideoContent": {
+      "clean": "cu.todus.android.data.db.pojo.content.VideoContent",
+      "role": "Message content payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.content.VoiceContent": {
+      "clean": "cu.todus.android.data.db.pojo.content.VoiceContent",
+      "role": "Message content payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.content.statusContent.StatusImageContent": {
+      "clean": "cu.todus.android.data.db.pojo.content.statusContent.StatusImageContent",
+      "role": "Status content payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.content.statusContent.StatusTextContent": {
+      "clean": "cu.todus.android.data.db.pojo.content.statusContent.StatusTextContent",
+      "role": "Status content payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.content.statusContent.StatusVideoContent": {
+      "clean": "cu.todus.android.data.db.pojo.content.statusContent.StatusVideoContent",
+      "role": "Status content payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.info.ConfigChangeInChannel": {
+      "clean": "cu.todus.android.data.db.pojo.info.ConfigChangeInChannel",
+      "role": "Message info payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.info.ConfigChangeInGroup": {
+      "clean": "cu.todus.android.data.db.pojo.info.ConfigChangeInGroup",
+      "role": "Message info payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.info.DatePayload": {
+      "clean": "cu.todus.android.data.db.pojo.info.DatePayload",
+      "role": "Message info payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.info.DestroyGroup": {
+      "clean": "cu.todus.android.data.db.pojo.info.DestroyGroup",
+      "role": "Message info payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.info.MessagePayload": {
+      "clean": "cu.todus.android.data.db.pojo.info.MessagePayload",
+      "role": "Message info payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.info.PrivilegesChangeInChannel": {
+      "clean": "cu.todus.android.data.db.pojo.info.PrivilegesChangeInChannel",
+      "role": "Message info payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.info.PrivilegesChangeInGroup": {
+      "clean": "cu.todus.android.data.db.pojo.info.PrivilegesChangeInGroup",
+      "role": "Message info payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.info.RoomBannerPayload": {
+      "clean": "cu.todus.android.data.db.pojo.info.RoomBannerPayload",
+      "role": "Message info payload model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.messageentity.MentionLink": {
+      "clean": "cu.todus.android.data.db.pojo.messageentity.MentionLink",
+      "role": "Message entity projection",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.messageentity.MentionName": {
+      "clean": "cu.todus.android.data.db.pojo.messageentity.MentionName",
+      "role": "Message entity projection",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.db.pojo.messageentity.MessageEntity": {
+      "clean": "cu.todus.android.data.db.pojo.messageentity.MessageEntity",
+      "role": "Message entity projection",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.rest.BaseResponse": {
+      "clean": "cu.todus.android.data.rest.BaseResponse",
+      "role": "REST data model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.rest.entity.CardEntity": {
+      "clean": "cu.todus.android.data.rest.entity.CardEntity",
+      "role": "REST entity model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.rest.entity.Contact": {
+      "clean": "cu.todus.android.data.rest.entity.Contact",
+      "role": "REST entity model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.rest.entity.Info": {
+      "clean": "cu.todus.android.data.rest.entity.Info",
+      "role": "REST entity model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.rest.entity.LastRelease": {
+      "clean": "cu.todus.android.data.rest.entity.LastRelease",
+      "role": "REST entity model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.rest.entity.NewEntity": {
+      "clean": "cu.todus.android.data.rest.entity.NewEntity",
+      "role": "REST entity model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.rest.entity.StickerPack": {
+      "clean": "cu.todus.android.data.rest.entity.StickerPack",
+      "role": "REST entity model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.rest.request.AddProductRequest": {
+      "clean": "cu.todus.android.data.rest.request.AddProductRequest",
+      "role": "REST request DTO",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.rest.request.BaseRequest": {
+      "clean": "cu.todus.android.data.rest.request.BaseRequest",
+      "role": "REST request DTO",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.rest.request.FileUserRequest": {
+      "clean": "cu.todus.android.data.rest.request.FileUserRequest",
+      "role": "REST request DTO",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.rest.request.InboxMessagesRequest": {
+      "clean": "cu.todus.android.data.rest.request.InboxMessagesRequest",
+      "role": "REST request DTO",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.rest.request.LinkInfoRequest": {
+      "clean": "cu.todus.android.data.rest.request.LinkInfoRequest",
+      "role": "REST request DTO",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.rest.request.LinkRequest": {
+      "clean": "cu.todus.android.data.rest.request.LinkRequest",
+      "role": "REST request DTO",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.rest.request.LinkedDeviceLogoutRequest": {
+      "clean": "cu.todus.android.data.rest.request.LinkedDeviceLogoutRequest",
+      "role": "REST request DTO",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.rest.request.MeRequest": {
+      "clean": "cu.todus.android.data.rest.request.MeRequest",
+      "role": "REST request DTO",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.rest.request.MucInfoRequest": {
+      "clean": "cu.todus.android.data.rest.request.MucInfoRequest",
+      "role": "REST request DTO",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.rest.request.RegisterRequest": {
+      "clean": "cu.todus.android.data.rest.request.RegisterRequest",
+      "role": "REST request DTO",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.rest.request.ReportMessageRequest": {
+      "clean": "cu.todus.android.data.rest.request.ReportMessageRequest",
+      "role": "REST request DTO",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.rest.request.UpdateProductRequest": {
+      "clean": "cu.todus.android.data.rest.request.UpdateProductRequest",
+      "role": "REST request DTO",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.rest.request.VerifyPhoneNumberRequest": {
+      "clean": "cu.todus.android.data.rest.request.VerifyPhoneNumberRequest",
+      "role": "REST request DTO",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.rest.response.AddProductResponse": {
+      "clean": "cu.todus.android.data.rest.response.AddProductResponse",
+      "role": "REST response DTO",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.rest.response.CatalogFilteredResponse": {
+      "clean": "cu.todus.android.data.rest.response.CatalogFilteredResponse",
+      "role": "REST response DTO",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.rest.response.CatalogResponse": {
+      "clean": "cu.todus.android.data.rest.response.CatalogResponse",
+      "role": "REST response DTO",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.rest.response.LastReleaseResponse": {
+      "clean": "cu.todus.android.data.rest.response.LastReleaseResponse",
+      "role": "REST response DTO",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.rest.response.LinkResponse": {
+      "clean": "cu.todus.android.data.rest.response.LinkResponse",
+      "role": "REST response DTO",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.rest.response.LinkedDeviceLoginResponse": {
+      "clean": "cu.todus.android.data.rest.response.LinkedDeviceLoginResponse",
+      "role": "REST response DTO",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.rest.response.LinkedDevicesResponse": {
+      "clean": "cu.todus.android.data.rest.response.LinkedDevicesResponse",
+      "role": "REST response DTO",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.rest.response.TagsResponse": {
+      "clean": "cu.todus.android.data.rest.response.TagsResponse",
+      "role": "REST response DTO",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.rest.response.TokenResponse": {
+      "clean": "cu.todus.android.data.rest.response.TokenResponse",
+      "role": "REST response DTO",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.rest.response.UrlResponse": {
+      "clean": "cu.todus.android.data.rest.response.UrlResponse",
+      "role": "REST response DTO",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.rest.response.VersionResponse": {
+      "clean": "cu.todus.android.data.rest.response.VersionResponse",
+      "role": "REST response DTO",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.wrapper.DataWrapper": {
+      "clean": "cu.todus.android.data.wrapper.DataWrapper",
+      "role": "Data/flow state wrapper",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.wrapper.FlowsState": {
+      "clean": "cu.todus.android.data.wrapper.FlowsState",
+      "role": "Data/flow state wrapper",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.wrapper.ResponseBody": {
+      "clean": "cu.todus.android.data.wrapper.ResponseBody",
+      "role": "Data/flow state wrapper",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.wrapper.Status": {
+      "clean": "cu.todus.android.data.wrapper.Status",
+      "role": "Data/flow state wrapper",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.xmpp.AddMembersToGroupResponse": {
+      "clean": "cu.todus.android.data.xmpp.AddMembersToGroupResponse",
+      "role": "XMPP payload data model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.xmpp.AdminGroupActionsResponse": {
+      "clean": "cu.todus.android.data.xmpp.AdminGroupActionsResponse",
+      "role": "XMPP payload data model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.xmpp.ChannelAdmin": {
+      "clean": "cu.todus.android.data.xmpp.ChannelAdmin",
+      "role": "XMPP payload data model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.xmpp.ChannelInfo": {
+      "clean": "cu.todus.android.data.xmpp.ChannelInfo",
+      "role": "XMPP payload data model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.xmpp.ChatMarker": {
+      "clean": "cu.todus.android.data.xmpp.ChatMarker",
+      "role": "XMPP payload data model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.xmpp.EditToDusIdResponse": {
+      "clean": "cu.todus.android.data.xmpp.EditToDusIdResponse",
+      "role": "XMPP payload data model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.xmpp.FileResponse": {
+      "clean": "cu.todus.android.data.xmpp.FileResponse",
+      "role": "XMPP payload data model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.xmpp.FollowState": {
+      "clean": "cu.todus.android.data.xmpp.FollowState",
+      "role": "XMPP payload data model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.xmpp.GroupAffiliation": {
+      "clean": "cu.todus.android.data.xmpp.GroupAffiliation",
+      "role": "XMPP payload data model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.xmpp.GroupConfiguration": {
+      "clean": "cu.todus.android.data.xmpp.GroupConfiguration",
+      "role": "XMPP payload data model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.xmpp.JoinResult": {
+      "clean": "cu.todus.android.data.xmpp.JoinResult",
+      "role": "XMPP payload data model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.xmpp.Muc": {
+      "clean": "cu.todus.android.data.xmpp.Muc",
+      "role": "XMPP payload data model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.xmpp.MucInfo": {
+      "clean": "cu.todus.android.data.xmpp.MucInfo",
+      "role": "XMPP payload data model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.xmpp.StatusContent": {
+      "clean": "cu.todus.android.data.xmpp.StatusContent",
+      "role": "XMPP payload data model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.xmpp.TurnCredentials": {
+      "clean": "cu.todus.android.data.xmpp.TurnCredentials",
+      "role": "XMPP payload data model",
+      "confidence": "high"
+    },
+    "cu.todus.android.data.xmpp.TurnUri": {
+      "clean": "cu.todus.android.data.xmpp.TurnUri",
+      "role": "XMPP payload data model",
+      "confidence": "high"
+    },
+    "cu.todus.android.db.dao.toDus.AttachmentDao": {
+      "clean": "cu.todus.android.db.dao.toDus.AttachmentDao",
+      "role": "Room DAO",
+      "confidence": "high"
+    },
+    "cu.todus.android.db.dao.toDus.ChunkDao": {
+      "clean": "cu.todus.android.db.dao.toDus.ChunkDao",
+      "role": "Room DAO",
+      "confidence": "high"
+    },
+    "cu.todus.android.db.dao.toDus.ContactDao": {
+      "clean": "cu.todus.android.db.dao.toDus.ContactDao",
+      "role": "Room DAO",
+      "confidence": "high"
+    },
+    "cu.todus.android.db.dao.toDus.LinkedDeviceDao": {
+      "clean": "cu.todus.android.db.dao.toDus.LinkedDeviceDao",
+      "role": "Room DAO",
+      "confidence": "high"
+    },
+    "cu.todus.android.db.dao.toDus.MarkerActionDao": {
+      "clean": "cu.todus.android.db.dao.toDus.MarkerActionDao",
+      "role": "Room DAO",
+      "confidence": "high"
+    },
+    "cu.todus.android.db.dao.toDus.MessageDao": {
+      "clean": "cu.todus.android.db.dao.toDus.MessageDao",
+      "role": "Room DAO",
+      "confidence": "high"
+    },
+    "cu.todus.android.db.dao.toDus.ReactionDao": {
+      "clean": "cu.todus.android.db.dao.toDus.ReactionDao",
+      "role": "Room DAO",
+      "confidence": "high"
+    },
+    "cu.todus.android.db.dao.toDus.RoomDao": {
+      "clean": "cu.todus.android.db.dao.toDus.RoomDao",
+      "role": "Room DAO",
+      "confidence": "high"
+    },
+    "cu.todus.android.db.dao.toDus.RosterChangeDao": {
+      "clean": "cu.todus.android.db.dao.toDus.RosterChangeDao",
+      "role": "Room DAO",
+      "confidence": "high"
+    },
+    "cu.todus.android.db.dao.toDus.StatusDao": {
+      "clean": "cu.todus.android.db.dao.toDus.StatusDao",
+      "role": "Room DAO",
+      "confidence": "high"
+    },
+    "cu.todus.android.db.dao.toDus.StickerDao": {
+      "clean": "cu.todus.android.db.dao.toDus.StickerDao",
+      "role": "Room DAO",
+      "confidence": "high"
+    },
+    "cu.todus.android.db.dao.toDus.StickerPackDao": {
+      "clean": "cu.todus.android.db.dao.toDus.StickerPackDao",
+      "role": "Room DAO",
+      "confidence": "high"
+    },
+    "cu.todus.android.db.dao.toDus.UserDao": {
+      "clean": "cu.todus.android.db.dao.toDus.UserDao",
+      "role": "Room DAO",
+      "confidence": "high"
+    },
+    "cu.todus.android.db.dao.toDus.UserRoomJoinDao": {
+      "clean": "cu.todus.android.db.dao.toDus.UserRoomJoinDao",
+      "role": "Room DAO",
+      "confidence": "high"
     }
   }
 }
