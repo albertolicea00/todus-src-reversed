@@ -114,11 +114,27 @@ def main():
     if replacements != 1:
         parser.error("Raw R package differs from the expected target namespace")
     generated_r.write_text(clean_r)
+    # Reconstructed app classes must come from the clean sources, not from the
+    # APK bytecode: stale bytecode copies of mapped classes (and their nested
+    # $-classes) can shadow top-level obfuscated library packages (JLS 6.4.1).
+    mapping = json.loads((root / "mappings/classes.json").read_text())["classes"]
+    reconstructed = {name.replace(".", "/") for name in mapping}
+    filtered_jar = run / "target-bytecode-without-reconstructed.jar"
+    excluded_entries = []
+    with zipfile.ZipFile(jars["bytecode_jar"]) as source_jar, \
+            zipfile.ZipFile(filtered_jar, "w", zipfile.ZIP_DEFLATED) as target_jar:
+        for entry in source_jar.infolist():
+            stem = entry.filename[:-len(".class")] if entry.filename.endswith(".class") else None
+            if stem is not None and (stem in reconstructed or stem.split("$", 1)[0] in reconstructed):
+                excluded_entries.append(entry.filename)
+                continue
+            target_jar.writestr(entry, source_jar.read(entry))
+    classpath = [jars["android_jar"], filtered_jar]
     argfile = run / "sources.txt"
     argfile.write_text("\n".join(quote_arg(path) for path in sources + [generated_r]) + "\n")
     command = [javac, "-J-Duser.language=en", "-J-Duser.country=US", "-proc:none",
                "-Xmaxerrs", "10000", "-Xmaxwarns", "10000", "-encoding", "UTF-8",
-               "-classpath", os.pathsep.join(str(p) for p in jars.values()),
+               "-classpath", os.pathsep.join(str(p) for p in classpath),
                "-sourcepath", "", "-d", str(classes), "@" + str(argfile)]
     version = subprocess.run([javac, "-version"], capture_output=True, text=True,
                              timeout=15)
@@ -166,6 +182,7 @@ def main():
                          for label, path in jars.items()},
         "apk": {"path": str(apk), "sha256": sha256(apk)} if apk else None,
         "bytecode_provenance": "User-supplied local artifact; conversion provenance is not automatically attested",
+        "bytecode_entries_excluded_as_reconstructed": len(excluded_entries),
         "input_sha256": before, "generated_r_sha256": sha256(generated_r),
         "diagnostics_by_file": dict(sorted(by_file.items())),
     }
